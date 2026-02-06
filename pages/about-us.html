@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jugetería Cósmica</title>
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <header class="header__container">
+        <div class="container d-flex justify-between align-center">
+            <div class="d-flex">
+                <button aria-label="Abrir menú" class="btn btn__primary-solid header__button-burger-menu" onclick="handleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h1><a href="../index.html">Jugetería Cósmica</a></h1>
+            </div>
+                <div class="logo">
+                  <img src="/assets/logo.png" alt="Logo Juguetería Cósmica" class="logo__img">
+                </div>
+            <div class="header__content">
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <aside id="menu" class="header__menu">
+        <div class="header__content">
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </aside>
+    <main class="about-container">
+    <section id="hero-about">
+        <div class="about">
+        <h1 class="hero-about__title">Conoce Nuestra Historia</h1>
+         <div class="about-info">
+            <h2>Diseñamos juegos con estilo.</h2>
+            </div>
+        <div class="hero-about__image-container">
+             <img src="../assets/diseño.JPG" alt="lugarJugeteria" class="hero-about__img">
+        </div>
+        <div class="about-content__text">
+           <strong>Games Cósmicos</strong> nació en 2026 con la misión de conectar a los jugadores con experiencias únicas.</p>
+        <div class="about-content__text">
+            <p>Soy Leila, y diseñé este espacio cósmico para que encuentres tu jugete ideal. Te presento mi espacio de juego e innovación creados por el ingenio de una diseñadora industrial y de la mano de un arduo camino de investigacion con terapeutas, para un mejor estudio de las necesidades ludicas de nuestros niños.</p>
+        </div>
+        <div class="about-visual">
+           <img src="../assets/cosmicaJuegos.jpg" alt="lugarJugeteria">
+          </div>
+        </div>
+    </section>
+</main>
+    <footer class="footer__container">
+        <span class="footer__copy">mi-eccomerce.com - Copyrigth 2026</span>
+    </footer>
+    <script src="/js/index.js"></script>
+    <script src="https://kit.fontawesome.com/70fd3fb018.js" crossorigin="anonymous"></script>
+</body>
+</html>

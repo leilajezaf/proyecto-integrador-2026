@@ -1,0 +1,127 @@
+@use "../utils/mixins" as *;
+@use "../utils/variables" as *;
+
+.header__container {
+    background-color: $primary-dark-color;
+    color: $light-font-color;
+    min-height: $header-height;
+    left: 0;
+    padding: 0,5rem 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+    .header__button-burger-menu {
+        background: transparent;
+        display: none; 
+        font-size: 1.8rem;
+        color: $primary-light-color; 
+        @include to-breakpoint (md) {
+            display: block;
+        }
+        // Estilos específicos para el grupo del H1 y el menú burger
+        .d-flex { 
+        display: flex;
+        align-items: center;
+        gap: 6px; //espacio entre el icono de hamburguesa y el H1
+        } 
+         .logo {
+        margin-right: 0; // Espacio entre logo y texto
+        margin-left: 20px;
+        padding: 2rem;
+        align-items:center;
+         }
+        .logo_img {
+        height: 10px; 
+        width: auto;
+        display: block;
+        object-fit: contain;
+        }
+    }
+
+    .header__content {
+        align-items: center;
+        display: flex;
+        gap: 1rem;
+        @include to-breakpoint (lg) {
+            flex-direction: column;
+            align-items: end;
+            gap: 0.25rem;
+        }
+        @include to-breakpoint (md) {
+            display: none;
+        }
+    }
+    .header__navigation ul {
+        display: flex;
+        gap: 1rem;
+        margin: 0.5rem;// margin :0
+        padding: 0;
+        li {
+            list-style: none;
+            .header__navigation-link:hover {
+                cursor: pointer;
+                color: $secondary-color;
+            }
+        }
+    }
+    .header__searcher-form {
+        align-items: center;
+        display: flex;
+        gap: 1rem;
+        .header__searcher-input {
+            background-color: $primary-light-color;
+            border: 1px solid $secondary-dark-color;
+            border-radius: 0.75rem;
+            padding: 0.5rem 1rem;
+        }
+    }
+}
+
+.header__menu {
+    display: none;
+    background-color: $primary-color;
+    min-width: 75vw;
+    left: 0;
+    position: fixed;
+    top: $header-height;
+    top: 5rem;
+    z-index: 2;
+    &.show {
+        display: block;
+    }
+    .header__content {
+        align-items: start;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin-bottom: 0.5rem;
+        padding-top: 0.5rem;
+    }
+    .header__navigation ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        //margin: 1rem;
+        padding: 0 1.5rem;
+        li {
+            list-style: none;
+            .header__navigation-link:hover {
+                cursor: pointer;
+                color: $secondary-color;
+            }
+        }
+    }
+    .header__searcher-form {
+        align-items: center;
+        display: flex;
+        gap: 1rem;
+        padding: 0 1.5rem;
+        .header__searcher-input {
+            background-color: $primary-light-color;
+            border: 1px solid $secondary-dark-color;
+            border-radius: 0.75rem;
+            padding: 0.5rem 1rem;
+        }
+    }
+}

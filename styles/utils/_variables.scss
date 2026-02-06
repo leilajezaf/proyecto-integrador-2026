@@ -1,0 +1,54 @@
+
+$primary-color: #6D597A;
+$primary-dark-color: #355070;
+$primary-light-color: #E3E9EF;
+
+$secondary-color: #E56B6F;
+$secondary-dark-color: #B56576;
+$secondary-light-color: #EAAC8B;
+
+$error-color: rgb(145, 26, 26);
+
+$dark-font-color: #111;
+$light-font-color: #eee;
+
+$white: #fff;
+
+$header-height: 4.5rem;
+$footer-height: 6rem;
+
+$font-main: 'Poppins', sans-serif;  // Para el cuerpo
+$font-heading: 'SN Pro', sans-serif; // Para títuloss
+
+$spacings: (
+    m: margin,
+    mt: margin-top,
+    mb: margin-bottom,
+    ml: margin-left,
+    mr: margin-right,
+    p: padding,
+    pt: padding-top,
+    pb: padding-bottom,
+    pl: padding-left,
+    pr: padding-right,
+);
+
+$grid-columns: 12;
+
+$breakpoints: (
+    xs: 0,
+    sm: 576px,
+    md: 768px,
+    lg: 992px,
+    xl: 1200px,
+    xxl: 1400px,
+);
+
+$container-width: (
+    xs: 360px,
+    sm: 520px,
+    md: 720px,
+    lg: 880px,
+    xl: 1120px,
+    xxl: 1200px,
+)

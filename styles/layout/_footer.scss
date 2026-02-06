@@ -1,0 +1,45 @@
+@use "../utils/variables" as *;
+
+.footer__container {
+    background: $secondary-color;
+    color: $light-font-color;
+    height: auto;
+    left: 0;
+    padding: 2rem 0;//espacio interno para que el contenido no toque los bordes
+    margin-top: 3rem;
+    position: relative;
+    width: 100%;
+    .footer__content {
+        display: flex; //las nuevas secciones (Explorar, Contacto) organizadas en línea
+        justify-content: space-around;
+        flex-wrap: wrap; // Permite que bajen si no hay espacio
+        margin-bottom: 2rem;
+    }
+
+    .footer__title {
+        font-family: $font-heading; 
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+    }
+
+    .footer__list {
+        list-style: none;
+        padding: 0;
+        li { margin-bottom: 0.5rem;
+         }
+        a { text-decoration: none; color: inherit; &:hover { opacity: 0.8; } }
+    }
+
+    .footer__bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1rem;
+        text-align: center;
+        .footer__copy {
+        display: block;
+        text-align: center;
+        font-size: 0.9rem;
+        width: 100%;
+         }
+    }
+}
